@@ -1,4 +1,7 @@
-
+---
+title: Wi-Fi Security Demo
+layout: page
+---
 
 # {{page.title}}
 
@@ -30,7 +33,7 @@
 > **DISCLAIMER:** The information provided here is for educational purposes only. This demonstration's purpose is to illustrate why security matters and how hackers take advantage of poorly secured networks. 
 > ⚠️ ⚠️ ⚠️ ⚠️ Legal & Ethical Warning⚠️ ⚠️ ⚠️ ⚠️ 
 > * Only test networks you own or have permission to audit.
-> * Unauthorized hacking is illegal in most countries.
+> * Unauthorized access to any computer is a crime!
 
 
 
